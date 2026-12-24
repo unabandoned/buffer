@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.0.8](https://github.com/unabandoned/buffer/compare/buffer-v6.0.7...buffer-v6.0.8) (2026-12-19)
+
+
+### Bug Fixes
+
+* stop dev-only commits from cutting releases ([#47](https://github.com/unabandoned/buffer/issues/47)) ([9a90334](https://github.com/unabandoned/buffer/commit/9a90334088fa3cd35e78a198c1611bb8de792204))
+
 ## [6.0.7](https://github.com/unabandoned/buffer/compare/buffer-v6.0.6...buffer-v6.0.7) (2026-09-22)
 
 
