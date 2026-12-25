@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.0.9](https://github.com/unabandoned/buffer/compare/buffer-v6.0.8...buffer-v6.0.9) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#72](https://github.com/unabandoned/buffer/issues/72)) ([69a70d5](https://github.com/unabandoned/buffer/commit/69a70d536305ef205873650041a3852d8177f41c))
+
 ## [6.0.8](https://github.com/unabandoned/buffer/compare/buffer-v6.0.7...buffer-v6.0.8) (2026-12-19)
 
 
